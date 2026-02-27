@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply m-0 min-h-screen overflow-x-hidden bg-bg font-body text-text;
+  background:
+    radial-gradient(circle at 20% 15%, #ffd7bd 0%, transparent 30%),
+    radial-gradient(circle at 80% 25%, #ccf3ec 0%, transparent 28%),
+    #fff9ed;
+}
